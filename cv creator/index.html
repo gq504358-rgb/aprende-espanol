@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Generador de CV</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Librería para PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+<h1>📄 Generador de Currículum Online</h1>
+
+<div class="container">
+  <div class="form">
+    <h2>Datos</h2>
+    <input id="name" placeholder="Nombre completo">
+    <input id="title" placeholder="Título profesional">
+    <textarea id="experience" placeholder="Experiencia laboral"></textarea>
+    <textarea id="education" placeholder="Educación"></textarea>
+
+    <button onclick="updateCV()">Actualizar CV</button>
+    <button onclick="downloadPDF()">Descargar PDF</button>
+  </div>
+
+  <div class="cv" id="cv">
+    <h2 id="cv-name">Tu nombre</h2>
+    <h4 id="cv-title">Tu título</h4>
+
+    <hr>
+
+    <p><strong>Experiencia</strong></p>
+    <p id="cv-experience">Tu experiencia aparecerá aquí</p>
+
+    <p><strong>Educación</strong></p>
+    <p id="cv-education">Tu educación aparecerá aquí</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
